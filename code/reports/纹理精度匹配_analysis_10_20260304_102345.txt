@@ -1,0 +1,157 @@
+生成时间: 2026-03-04 10:23:45
+分析类型: full_analysis
+RDC 文件: C:\Users\zhangbin24\Downloads\h74-android\10.rdc
+RDC 大小: 209.8 MB
+
+============================================================
+  RenderDoc Android 远程回放 - 全量分析报告
+  时间: 2026-03-04 10:23:45
+  RDC:  10.rdc
+============================================================
+  ✅ 连接成功! (耗时 0.0s)
+  ✅ 上传完成! 耗时: 5.4s
+  远程路径: /sdcard/Android/media/org.renderdoc.renderdoccmd.arm64/files/RenderDoc/org.renderdoc.renderdoccmd.arm64_2026.03.04_10.23_remotecopy_16999_0.rdc
+  ✅ 回放控制器创建成功! 耗时: 4.8s
+
+============================================================
+  🔍 纹理精度匹配分析
+============================================================
+    分析 Draw 数:             901
+    小纹理阈值:          ≤512×512
+
+----------------------------------------
+  【小纹理命中统计】
+----------------------------------------
+    绑定小纹理的 Draw:        754 (83.7%)
+    小纹理尺寸分布:
+       512×512 :   948 次
+         2×1   :   564 次
+         4×4   :   504 次
+       256×256 :   472 次
+       128×128 :   129 次
+        10×256 :    86 次
+       128×64  :    46 次
+        64×64  :    38 次
+         8×8   :    26 次
+         2×2   :    24 次
+      ... 共 29 种尺寸
+
+----------------------------------------
+  【TEXCOORD 属性精度分布 (全局)】
+----------------------------------------
+    RG32_FLOAT  (32-bit 全精度):  2297 (100.0%)
+
+----------------------------------------
+  【小纹理 (≤512×512) 场景下 TEXCOORD 精度】
+----------------------------------------
+    RG32_FLOAT  (32-bit 全精度):  2134 (100.0%) ⬅️ 可优化
+
+----------------------------------------
+  【优化评估】
+----------------------------------------
+    可优化 Draw 数:           754 (83.7%)
+    预估可节省带宽:          28.90 MB
+    (float32 UV → u16 unorm UV, 每分量省 2 bytes)
+    ⚠️ 有 754 个 Draw 使用小纹理却绑定了 float32 UV
+    建议: 对 ≤512×512 纹理，将 RG32_FLOAT UV 降为 RG16_UNORM
+
+----------------------------------------
+  【可优化 Draw 详细 (Top 20)】
+----------------------------------------
+    EID 245  顶点=2,556  float32 UV×2
+      📷 512×512 ASTC_UNORM [Pixel]
+      📐 TEXCOORD0: RG32_FLOAT (float32) ⬅️ 可降精度
+      📐 TEXCOORD2: RGBA32_FLOAT (float32) ⬅️ 可降精度
+    EID 251  顶点=4,452  float32 UV×2
+      📷 512×512 ASTC_UNORM [Pixel]
+      📐 TEXCOORD0: RG32_FLOAT (float32) ⬅️ 可降精度
+      📐 TEXCOORD2: RGBA32_FLOAT (float32) ⬅️ 可降精度
+    EID 257  顶点=426  float32 UV×2
+      📷 512×512 ASTC_UNORM [Pixel]
+      📐 TEXCOORD0: RG32_FLOAT (float32) ⬅️ 可降精度
+      📐 TEXCOORD2: RGBA32_FLOAT (float32) ⬅️ 可降精度
+    EID 263  顶点=873  float32 UV×2
+      📷 512×512 ASTC_UNORM [Pixel]
+      📐 TEXCOORD0: RG32_FLOAT (float32) ⬅️ 可降精度
+      📐 TEXCOORD2: RGBA32_FLOAT (float32) ⬅️ 可降精度
+    EID 269  顶点=516  float32 UV×2
+      📷 512×512 ASTC_UNORM [Pixel]
+      📐 TEXCOORD0: RG32_FLOAT (float32) ⬅️ 可降精度
+      📐 TEXCOORD2: RGBA32_FLOAT (float32) ⬅️ 可降精度
+    EID 275  顶点=2,286  float32 UV×2
+      📷 512×512 ASTC_UNORM [Pixel]
+      📐 TEXCOORD0: RG32_FLOAT (float32) ⬅️ 可降精度
+      📐 TEXCOORD2: RGBA32_FLOAT (float32) ⬅️ 可降精度
+    EID 281  顶点=462  float32 UV×2
+      📷 512×512 ASTC_UNORM [Pixel]
+      📐 TEXCOORD0: RG32_FLOAT (float32) ⬅️ 可降精度
+      📐 TEXCOORD2: RGBA32_FLOAT (float32) ⬅️ 可降精度
+    EID 287  顶点=1,560  float32 UV×2
+      📷 512×512 ASTC_UNORM [Pixel]
+      📐 TEXCOORD0: RG32_FLOAT (float32) ⬅️ 可降精度
+      📐 TEXCOORD2: RGBA32_FLOAT (float32) ⬅️ 可降精度
+    EID 293  顶点=8,685  float32 UV×2
+      📷 512×512 ASTC_UNORM [Pixel]
+      📐 TEXCOORD0: RG32_FLOAT (float32) ⬅️ 可降精度
+      📐 TEXCOORD2: RGBA32_FLOAT (float32) ⬅️ 可降精度
+    EID 299  顶点=639  float32 UV×2
+      📷 512×512 ASTC_UNORM [Pixel]
+      📐 TEXCOORD0: RG32_FLOAT (float32) ⬅️ 可降精度
+      📐 TEXCOORD2: RGBA32_FLOAT (float32) ⬅️ 可降精度
+    EID 305  顶点=1,299  float32 UV×2
+      📷 512×512 ASTC_UNORM [Pixel]
+      📐 TEXCOORD0: RG32_FLOAT (float32) ⬅️ 可降精度
+      📐 TEXCOORD2: RGBA32_FLOAT (float32) ⬅️ 可降精度
+    EID 311  顶点=4,500  float32 UV×2
+      📷 512×512 ASTC_UNORM [Pixel]
+      📐 TEXCOORD0: RG32_FLOAT (float32) ⬅️ 可降精度
+      📐 TEXCOORD2: RGBA32_FLOAT (float32) ⬅️ 可降精度
+    EID 317  顶点=144  float32 UV×2
+      📷 512×512 ASTC_UNORM [Pixel]
+      📐 TEXCOORD0: RG32_FLOAT (float32) ⬅️ 可降精度
+      📐 TEXCOORD2: RGBA32_FLOAT (float32) ⬅️ 可降精度
+    EID 323  顶点=6,318  float32 UV×2
+      📷 512×512 ASTC_UNORM [Pixel]
+      📐 TEXCOORD0: RG32_FLOAT (float32) ⬅️ 可降精度
+      📐 TEXCOORD2: RGBA32_FLOAT (float32) ⬅️ 可降精度
+    EID 332  顶点=105  float32 UV×2
+      📷 512×512 ASTC_UNORM [Pixel]
+      📐 TEXCOORD0: RG32_FLOAT (float32) ⬅️ 可降精度
+      📐 TEXCOORD2: RGBA32_FLOAT (float32) ⬅️ 可降精度
+    EID 434  顶点=96  float32 UV×1
+      📷 512×512 ASTC_UNORM [Pixel]
+      📐 TEXCOORD0: RG32_FLOAT (float32) ⬅️ 可降精度
+    EID 440  顶点=672  float32 UV×1
+      📷 256×256 ASTC_UNORM [Pixel]
+      📐 TEXCOORD0: RG32_FLOAT (float32) ⬅️ 可降精度
+    EID 446  顶点=96  float32 UV×1
+      📷 512×512 ASTC_UNORM [Pixel]
+      📐 TEXCOORD0: RG32_FLOAT (float32) ⬅️ 可降精度
+    EID 452  顶点=96  float32 UV×1
+      📷 512×512 ASTC_UNORM [Pixel]
+      📐 TEXCOORD0: RG32_FLOAT (float32) ⬅️ 可降精度
+    EID 458  顶点=96  float32 UV×1
+      📷 512×512 ASTC_UNORM [Pixel]
+      📐 TEXCOORD0: RG32_FLOAT (float32) ⬅️ 可降精度
+    ... 共 100 个可优化 Draw
+============================================================
+
+============================================================
+  ⏱️ 各阶段耗时汇总
+============================================================
+    连接远程服务器                            0.01s
+    上传 RDC 文件                          5.42s
+    创建回放控制器                            4.78s
+    纹理精度匹配分析                         137.74s
+    总计 (含脚本开销)                       147.96s
+============================================================
+
+============================================================
+  ⏱️ 各阶段耗时汇总
+============================================================
+    连接远程服务器                            0.01s
+    上传 RDC 文件                          5.42s
+    创建回放控制器                            4.78s
+    纹理精度匹配分析                         137.74s
+    总计                               147.95s
+============================================================

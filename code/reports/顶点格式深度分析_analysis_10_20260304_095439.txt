@@ -1,0 +1,193 @@
+生成时间: 2026-03-04 09:54:39
+分析类型: full_analysis
+RDC 文件: C:\Users\zhangbin24\Downloads\h74-android\10.rdc
+RDC 大小: 209.8 MB
+
+============================================================
+  RenderDoc Android 远程回放 - 全量分析报告
+  时间: 2026-03-04 09:54:39
+  RDC:  10.rdc
+============================================================
+  ✅ 连接成功! (耗时 0.0s)
+  ✅ 上传完成! 耗时: 5.4s
+  远程路径: /sdcard/Android/media/org.renderdoc.renderdoccmd.arm64/files/RenderDoc/org.renderdoc.renderdoccmd.arm64_2026.03.04_09.54_remotecopy_16999_0.rdc
+  ✅ 回放控制器创建成功! 耗时: 6.1s
+
+============================================================
+  📐 顶点格式深度分析
+============================================================
+    总 Draw 数:               901
+    分析 Draw 数:             901
+
+----------------------------------------
+  【Stream 分布统计】
+----------------------------------------
+    1 Stream(s):    23 次 (  2.6%) - 单 Stream (Interleaved)
+    4 Stream(s):   878 次 ( 97.4%) - 四 Stream (含 Instancing)
+
+----------------------------------------
+  【Stride 分布统计】
+----------------------------------------
+     24- 31 bytes:   27 (  3.0%) #
+     32- 39 bytes:   55 (  6.1%) ###
+     40- 47 bytes:   66 (  7.3%) ###
+     48- 55 bytes:   29 (  3.2%) #
+     56- 63 bytes:   13 (  1.4%) 
+     64- 71 bytes:  178 ( 19.8%) #########
+     72- 79 bytes:    1 (  0.1%) 
+    112-119 bytes:   86 (  9.5%) ####
+    120-127 bytes:  258 ( 28.6%) ##############
+    128-135 bytes:   59 (  6.5%) ###
+    136-143 bytes:    9 (  1.0%) 
+    144-151 bytes:    9 (  1.0%) 
+    152-159 bytes:   65 (  7.2%) ###
+    176-183 bytes:   32 (  3.6%) #
+    184-191 bytes:   13 (  1.4%) 
+    192-199 bytes:    1 (  0.1%) 
+
+----------------------------------------
+  【属性压缩分析】
+----------------------------------------
+    8-bit  压缩属性:   1007 ( 19.2%) - Normal/Color 等
+    16-bit 半精度:     1707 ( 32.5%) - UV/Tangent 等
+    32-bit 全精度:     2534 ( 48.3%) - Position 等
+    ✅ 压缩率 51.7%，顶点数据压缩良好
+
+----------------------------------------
+  【顶点格式 Top 15】
+----------------------------------------
+    1. 使用 297 次, Stride=116 bytes, Streams=4, 顶点总数=464,814
+       - BINORMAL:RGBA16_SNORM [16-bit半精度]
+       - NORMAL:RGBA8_UNORM [8-bit压缩]
+       - POSITION:RGBA16_FLOAT [16-bit半精度]
+       - TANGENT:RGBA16_SNORM [16-bit半精度]
+       - TEXCOORD0:RG32_FLOAT
+       - TEXCOORD3:RGBA32_FLOAT
+       ... 还有 2 个属性
+       示例 EID: 1874, 1879, 1884
+    2. 使用 124 次, Stride=152 bytes, Streams=4, 顶点总数=180,642
+       - BINORMAL:RGBA16_SNORM [16-bit半精度]
+       - COLOR:RGBA8_UNORM [8-bit压缩]
+       - NORMAL:RGBA8_UNORM [8-bit压缩]
+       - POSITION:RGBA16_FLOAT [16-bit半精度]
+       - TANGENT:RGBA16_SNORM [16-bit半精度]
+       - TEXCOORD0:RG32_FLOAT
+       ... 还有 2 个属性
+       示例 EID: 1219, 1225, 1231
+    3. 使用 64 次, Stride=24 bytes, Streams=1, 顶点总数=192
+       - POSITION:RGBA32_FLOAT
+       - TEXCOORD0:RG32_FLOAT
+       示例 EID: 792, 803, 814
+    4. 使用 54 次, Stride=68 bytes, Streams=4, 顶点总数=1,944
+       - POSITION:RGB32_FLOAT
+       - TEXCOORD2:RGBA32_FLOAT
+       - TEXCOORD3:RGBA32_FLOAT
+       示例 EID: 4548, 4555, 4562
+    5. 使用 51 次, Stride=24 bytes, Streams=4, 顶点总数=13,581
+       - COLOR:RGBA8_UNORM [8-bit压缩]
+       - POSITION:RGB32_FLOAT
+       - TEXCOORD0:RG32_FLOAT
+       示例 EID: 5579, 5726, 5730
+    6. 使用 43 次, Stride=124 bytes, Streams=4, 顶点总数=35,685
+       - BINORMAL:RGBA16_SNORM [16-bit半精度]
+       - NORMAL:RGBA8_UNORM [8-bit压缩]
+       - POSITION:RGBA16_FLOAT [16-bit半精度]
+       - TANGENT:RGBA16_SNORM [16-bit半精度]
+       - TEXCOORD0:RG32_FLOAT
+       示例 EID: 1354, 1360, 1366
+    7. 使用 37 次, Stride=64 bytes, Streams=4, 顶点总数=51,981
+       - COLOR:RGBA8_UNORM [8-bit压缩]
+       - NORMAL:RGBA8_UNORM [8-bit压缩]
+       - POSITION:RGBA16_FLOAT [16-bit半精度]
+       - TEXCOORD0:RG32_FLOAT
+       - TEXCOORD2:RGBA32_FLOAT
+       示例 EID: 245, 251, 257
+    8. 使用 30 次, Stride=132 bytes, Streams=4, 顶点总数=2,880
+       - TEXCOORD0:RG32_FLOAT
+       示例 EID: 434, 440, 446
+    9. 使用 29 次, Stride=124 bytes, Streams=4, 顶点总数=229,287
+       - BINORMAL:RGBA16_SNORM [16-bit半精度]
+       - BLENDINDICES:RGBA8_UINT [8-bit压缩]
+       - BLENDWEIGHT:RGBA8_UNORM [8-bit压缩]
+       - NORMAL:RGBA8_UNORM [8-bit压缩]
+       - POSITION:RGBA16_FLOAT [16-bit半精度]
+       - TANGENT:RGBA16_SNORM [16-bit半精度]
+       ... 还有 1 个属性
+       示例 EID: 2282, 2287, 2292
+    10. 使用 28 次, Stride=40 bytes, Streams=4, 顶点总数=197,832
+       - NORMAL:RGBA8_UNORM [8-bit压缩]
+       - POSITION:RGB32_FLOAT
+       - TEXCOORD0:RG32_FLOAT
+       示例 EID: 1710, 1715, 1720
+    11. 使用 27 次, Stride=180 bytes, Streams=4, 顶点总数=7,992
+       - NORMAL:RGBA8_UNORM [8-bit压缩]
+       - POSITION:RGBA16_FLOAT [16-bit半精度]
+       - TEXCOORD0:RG32_FLOAT
+       示例 EID: 5489, 5494, 5499
+    12. 使用 26 次, Stride=28 bytes, Streams=4, 顶点总数=906
+       - POSITION:RGB32_FLOAT
+       示例 EID: 4572, 4606, 4613
+    13. 使用 10 次, Stride=124 bytes, Streams=4, 顶点总数=40,569
+       - BLENDINDICES:RGBA8_UINT [8-bit压缩]
+       - BLENDWEIGHT:RGBA8_UNORM [8-bit压缩]
+       - NORMAL:RGBA8_UNORM [8-bit压缩]
+       - POSITION:RGBA16_FLOAT [16-bit半精度]
+       示例 EID: 348, 353, 358
+    14. 使用 10 次, Stride=44 bytes, Streams=4, 顶点总数=117,432
+       - BLENDINDICES:RGBA8_UINT [8-bit压缩]
+       - BLENDWEIGHT:RGBA8_UNORM [8-bit压缩]
+       - NORMAL:RGBA8_UNORM [8-bit压缩]
+       - POSITION:RGBA16_FLOAT [16-bit半精度]
+       - TEXCOORD0:RG32_FLOAT
+       示例 EID: 706, 726, 731
+    15. 使用 10 次, Stride=180 bytes, Streams=4, 顶点总数=240
+       - NORMAL:RGBA8_UNORM [8-bit压缩]
+       - POSITION:RGBA16_FLOAT [16-bit半精度]
+       - TEXCOORD0:RG32_FLOAT
+       - TEXCOORD3:RGBA32_FLOAT
+       - TEXCOORD4:RGBA32_FLOAT
+       - TEXCOORD5:RGBA32_FLOAT
+       ... 还有 2 个属性
+       示例 EID: 5536, 5541, 5546
+
+----------------------------------------
+  【Messiah EVertexFormat 匹配分析】
+----------------------------------------
+    ✓ 大型格式 (116B) - 含 Tangent/Binormal (使用 297 次)
+    ✓ 大型格式 (152B) - 含 Tangent/Binormal (使用 124 次)
+    ✓ P4F_T2F 或 P3F_N4B_T2F (24B) - 基础静态网格 (使用 64 次)
+    ✓ 多 Stream 拆分格式 (4 streams, 68B) (使用 54 次)
+    ✓ P4F_T2F 或 P3F_N4B_T2F (24B) - 基础静态网格 (使用 51 次)
+    ✓ 大型格式 (124B) - 含 Tangent/Binormal (使用 43 次)
+    ✓ 多 Stream 拆分格式 (4 streams, 64B) (使用 37 次)
+    ✓ 多 Stream 拆分格式 (4 streams, 132B) (使用 30 次)
+    ✓ 大型格式 (124B) - 含 Tangent/Binormal (使用 29 次)
+    ✓ 多 Stream 拆分格式 (4 streams, 40B) (使用 28 次)
+
+----------------------------------------
+  【总结评估】
+----------------------------------------
+    唯一格式数:          33
+    分析 Draw 数:        901
+    ❌ 格式种类过多，可能导致 PSO 碎片化
+============================================================
+
+============================================================
+  ⏱️ 各阶段耗时汇总
+============================================================
+    连接远程服务器                            0.01s
+    上传 RDC 文件                          5.37s
+    创建回放控制器                            6.12s
+    顶点格式深度分析                         136.31s
+    总计 (含脚本开销)                       147.82s
+============================================================
+
+============================================================
+  ⏱️ 各阶段耗时汇总
+============================================================
+    连接远程服务器                            0.01s
+    上传 RDC 文件                          5.37s
+    创建回放控制器                            6.12s
+    顶点格式深度分析                         136.31s
+    总计                               147.82s
+============================================================

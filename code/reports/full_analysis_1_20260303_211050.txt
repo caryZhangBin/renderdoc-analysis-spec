@@ -1,0 +1,162 @@
+生成时间: 2026-03-03 21:10:50
+分析类型: full_analysis
+RDC 文件: C:\Users\zhangbin24\Downloads\h74-android\1.rdc
+RDC 大小: 269.0 MB
+
+============================================================
+  RenderDoc Android 远程回放 - 全量分析报告
+  时间: 2026-03-03 21:10:50
+  RDC:  1.rdc
+============================================================
+  ✅ 连接成功! (耗时 0.0s)
+  ✅ 上传完成! 耗时: 6.9s
+  远程路径: /sdcard/Android/media/org.renderdoc.renderdoccmd.arm64/files/RenderDoc/org.renderdoc.renderdoccmd.arm64_2026.03.03_21.10_remotecopy_17254_0.rdc
+  ✅ 回放控制器创建成功! 耗时: 6.5s
+  API: GraphicsAPI.Vulkan
+
+============================================================
+  📊 基础统计 [Android]
+============================================================
+    顶层 Action 数:        130
+    Draw 调用数:          1177
+    Dispatch 调用数:        58
+    Clear 调用数:            0
+    Copy 调用数:            10
+    Marker 数量:          1347
+    总 Action 数:         4100
+    最大嵌套深度:            3
+============================================================
+
+  📱 移动端性能评估
+------------------------------------------------------------
+  ✅ Draw 调用数 (1177) 在移动端建议范围内 (< 2000)
+  ✅ Dispatch 调用数 (58) 正常
+============================================================
+
+============================================================
+  💾 GPU 内存占用
+============================================================
+    总 GPU 内存:           507.97 MB
+    ├─ 纹理:               405.90 MB (79.9%)
+    │   数量:                1137 个
+    └─ 缓冲区:             102.07 MB (20.1%)
+        数量:                1636 个
+
+    📊 纹理格式分布 (按大小):
+      R8G8B8A8_UNORM                   29 个   169.74 MB
+      ASTC_UNORM                      992 个    94.75 MB
+      D32S8                             3 个    37.94 MB
+      R16G16B16A16_FLOAT               43 个    31.82 MB
+      R16G16B16A16_UNORM                2 个    16.00 MB
+
+    ⚠️ 大纹理 (>16.00 MB):
+       • 4224x4224x1 R8G8B8A8_UNORM: 68.06 MB (Mip:1)
+       • 1260x2800x1 D32S8: 26.92 MB (Mip:1)
+============================================================
+
+============================================================
+  🎨 Overdraw 估算
+============================================================
+    总三角形数:           1,043,935
+    总顶点数:             3,131,807
+    总实例数:                 3,317
+    Draw 数:                  1,177
+    主屏幕分辨率:          1789x805
+    主屏幕像素:           1,440,145
+    估算平均 Overdraw:        72.5x
+    评级:                      ❌ 较高
+
+    ✅ 无高 Overdraw Draw (>3.0x)
+============================================================
+
+============================================================
+  🔗 Shader 绑定浪费
+============================================================
+    总绑定数:                   0
+    未使用绑定:                 0 (0.0%)
+    存在浪费的 Draw:            0 (0.0%)
+
+    按类型统计:
+      SRV: 0/0 (0.0%)
+      UAV: 0/0 (0.0%)
+      CBV: 0/0 (0.0%)
+
+    ✅ 无严重浪费的 Draw (阈值: 3)
+============================================================
+
+============================================================
+  🔺 顶点属性浪费
+============================================================
+    总 Draw 数:             1,177
+    存在浪费的 Draw:            0 (0.0%)
+    浪费带宽:                     0 B
+
+    ✅ 无严重浪费的 Draw (阈值: 100.00 KB)
+============================================================
+
+============================================================
+  🔗 Pass 依赖分析
+============================================================
+    总 Pass 数:                97
+    有依赖的 Pass:              0
+    独立 Pass:                 97 (可并行)
+
+    📊 依赖统计:
+      RAW 依赖:                 0
+      WAR 依赖:                 0
+      WAW 依赖:                 0
+      总依赖边数:               0
+
+    📑 Pass 列表:
+      🔵 [ 0] CopyEyeAdaptationCSPass[ComputePass] Draw:   0  R:  0  W:  0
+      🔵 [ 1] JokerFoliageIndirectCollectPass[ComputePass] Draw:   0  R:  0  W:  0
+      🔵 [ 2] JokerFoliageIndirectCollectPass[ComputePass] Draw:   0  R:  0  W:  0
+      🔵 [ 3] JokerFoliageIndirectCompactPass[ComputePass] Draw:   0  R:  0  W:  0
+      🔵 [ 4] JokerFoliageIndirectFinalPass[ComputePass] Draw:   0  R:  0  W:  0
+      🔵 [ 5] ShadowMapArrayGenerator[MainPass] Draw:  73  R:  0  W:  0
+      🔵 [ 6] ShadowMapArrayGenerator[MainPass] Draw:   9  R:  0  W:  0
+      🔵 [ 7] ScalablePrecomputedScatteringPass[MainPass] Draw:   1  R:  0  W:  0
+      🔵 [ 8] ScalablePrecomputedInDirectIrradinacePass[MainPass] Draw:   1  R:  0  W:  0
+      🔵 [ 9] ScalablePrecomputedInDirectDownSamplePass[MainPass] Draw:   1  R:  0  W:  0
+      🔵 [10] ScalablePrecomputedInDirectDownSamplePass2[MainPass] Draw:   1  R:  0  W:  0
+      🔵 [11] ScalablePrecomputedSkyViewLutPass[MainPass] Draw:   1  R:  0  W:  0
+      🔵 [12] ReflectionRender[MainPass] Draw:   0  R:  0  W:  0
+      🔵 [13] ReflectionDepthResolvePass[MainPass] Draw:   1  R:  0  W:  0
+      🔵 [14] TRenderSkyPass[MainPass]  Draw:   1  R:  0  W:  0
+      🔵 [15] ScalablePrecomputedViewToVolumeLutPass[ComputePass] Draw:   0  R:  0  W:  0
+      🔵 [16] ReflectionScalablePhysicalFog[MainPass] Draw:   1  R:  0  W:  0
+      🔵 [17] PhysicalSkyFog[MainPass]  Draw:   1  R:  0  W:  0
+      🔵 [18] CopyCurSceneToArray[MainPass] Draw:   1  R:  0  W:  0
+      🔵 [19] CopyCurSceneToArray[MainPass] Draw:   1  R:  0  W:  0
+      ... 共 97 个 Pass
+============================================================
+
+============================================================
+  ⏱️ 各阶段耗时汇总
+============================================================
+    连接远程服务器                            0.02s
+    上传 RDC 文件                          6.90s
+    创建回放控制器                            6.49s
+    基础统计                               0.02s
+    内存分析                               0.00s
+    Overdraw 估算                        0.01s
+    Shader 绑定浪费                      197.69s
+    顶点属性浪费                           188.15s
+    Pass 依赖分析                        188.95s
+    总计 (含脚本开销)                       588.25s
+============================================================
+
+============================================================
+  ⏱️ 各阶段耗时汇总
+============================================================
+    连接远程服务器                            0.02s
+    上传 RDC 文件                          6.90s
+    创建回放控制器                            6.49s
+    基础统计                               0.02s
+    内存分析                               0.00s
+    Overdraw 估算                        0.01s
+    Shader 绑定浪费                      197.69s
+    顶点属性浪费                           188.15s
+    Pass 依赖分析                        188.95s
+    总计                               588.24s
+============================================================

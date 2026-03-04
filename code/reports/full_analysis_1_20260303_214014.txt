@@ -1,0 +1,352 @@
+生成时间: 2026-03-03 21:40:14
+分析类型: full_analysis
+RDC 文件: C:\Users\zhangbin24\Downloads\h74-android\1.rdc
+RDC 大小: 269.0 MB
+
+============================================================
+  RenderDoc Android 远程回放 - 全量分析报告
+  时间: 2026-03-03 21:40:14
+  RDC:  1.rdc
+============================================================
+  ✅ 连接成功! (耗时 0.0s)
+  ✅ 上传完成! 耗时: 6.8s
+  远程路径: /sdcard/Android/media/org.renderdoc.renderdoccmd.arm64/files/RenderDoc/org.renderdoc.renderdoccmd.arm64_2026.03.03_21.40_remotecopy_17254_0.rdc
+  ✅ 回放控制器创建成功! 耗时: 6.4s
+  API: GraphicsAPI.Vulkan
+
+============================================================
+  📊 基础统计 [Android]
+============================================================
+    顶层 Action 数:        130
+    Draw 调用数:          1177
+    Dispatch 调用数:        58
+    Clear 调用数:            0
+    Copy 调用数:            10
+    Marker 数量:          1347
+    总 Action 数:         4100
+    最大嵌套深度:            3
+============================================================
+
+  📱 移动端性能评估
+------------------------------------------------------------
+  ✅ Draw 调用数 (1177) 在移动端建议范围内 (< 2000)
+  ✅ Dispatch 调用数 (58) 正常
+============================================================
+
+============================================================
+  💾 GPU 内存占用
+============================================================
+    总 GPU 内存:           507.97 MB
+    ├─ 纹理:               405.90 MB (79.9%)
+    │   数量:                1137 个
+    └─ 缓冲区:             102.07 MB (20.1%)
+        数量:                1636 个
+
+    📊 纹理格式分布 (按大小):
+      R8G8B8A8_UNORM                   29 个   169.74 MB
+      ASTC_UNORM                      992 个    94.75 MB
+      D32S8                             3 个    37.94 MB
+      R16G16B16A16_FLOAT               43 个    31.82 MB
+      R16G16B16A16_UNORM                2 个    16.00 MB
+
+    ⚠️ 大纹理 (>16.00 MB):
+       • 4224x4224x1 R8G8B8A8_UNORM: 68.06 MB (Mip:1)
+       • 1260x2800x1 D32S8: 26.92 MB (Mip:1)
+============================================================
+
+============================================================
+  🎨 Overdraw 估算
+============================================================
+    总三角形数:           1,043,935
+    总顶点数:             3,131,807
+    总实例数:                 3,317
+    Draw 数:                  1,177
+    主屏幕分辨率:          1789x805
+    主屏幕像素:           1,440,145
+    估算平均 Overdraw:        72.5x
+    评级:                      ❌ 较高
+
+    ✅ 无高 Overdraw Draw (>3.0x)
+============================================================
+
+============================================================
+  🔗 Shader 绑定浪费
+============================================================
+    总绑定数:                   0
+    未使用绑定:                 0 (0.0%)
+    存在浪费的 Draw:            0 (0.0%)
+
+    按类型统计:
+      SRV: 0/0 (0.0%)
+      UAV: 0/0 (0.0%)
+      CBV: 0/0 (0.0%)
+
+    ✅ 无严重浪费的 Draw (阈值: 3)
+============================================================
+
+============================================================
+  🔺 顶点属性浪费
+============================================================
+    总 Draw 数:             1,177
+    存在浪费的 Draw:            0 (0.0%)
+    浪费带宽:                     0 B
+
+    ✅ 无严重浪费的 Draw (阈值: 100.00 KB)
+============================================================
+
+============================================================
+  🔗 Pass 依赖分析
+============================================================
+    总 Pass 数:                97
+    有依赖的 Pass:              0
+    独立 Pass:                 97 (可并行)
+
+    📊 依赖统计:
+      RAW 依赖:                 0
+      WAR 依赖:                 0
+      WAW 依赖:                 0
+      总依赖边数:               0
+
+    📑 Pass 列表:
+      🔵 [ 0] CopyEyeAdaptationCSPass[ComputePass] Draw:   0  R:  0  W:  0
+      🔵 [ 1] JokerFoliageIndirectCollectPass[ComputePass] Draw:   0  R:  0  W:  0
+      🔵 [ 2] JokerFoliageIndirectCollectPass[ComputePass] Draw:   0  R:  0  W:  0
+      🔵 [ 3] JokerFoliageIndirectCompactPass[ComputePass] Draw:   0  R:  0  W:  0
+      🔵 [ 4] JokerFoliageIndirectFinalPass[ComputePass] Draw:   0  R:  0  W:  0
+      🔵 [ 5] ShadowMapArrayGenerator[MainPass] Draw:  73  R:  0  W:  0
+      🔵 [ 6] ShadowMapArrayGenerator[MainPass] Draw:   9  R:  0  W:  0
+      🔵 [ 7] ScalablePrecomputedScatteringPass[MainPass] Draw:   1  R:  0  W:  0
+      🔵 [ 8] ScalablePrecomputedInDirectIrradinacePass[MainPass] Draw:   1  R:  0  W:  0
+      🔵 [ 9] ScalablePrecomputedInDirectDownSamplePass[MainPass] Draw:   1  R:  0  W:  0
+      🔵 [10] ScalablePrecomputedInDirectDownSamplePass2[MainPass] Draw:   1  R:  0  W:  0
+      🔵 [11] ScalablePrecomputedSkyViewLutPass[MainPass] Draw:   1  R:  0  W:  0
+      🔵 [12] ReflectionRender[MainPass] Draw:   0  R:  0  W:  0
+      🔵 [13] ReflectionDepthResolvePass[MainPass] Draw:   1  R:  0  W:  0
+      🔵 [14] TRenderSkyPass[MainPass]  Draw:   1  R:  0  W:  0
+      🔵 [15] ScalablePrecomputedViewToVolumeLutPass[ComputePass] Draw:   0  R:  0  W:  0
+      🔵 [16] ReflectionScalablePhysicalFog[MainPass] Draw:   1  R:  0  W:  0
+      🔵 [17] PhysicalSkyFog[MainPass]  Draw:   1  R:  0  W:  0
+      🔵 [18] CopyCurSceneToArray[MainPass] Draw:   1  R:  0  W:  0
+      🔵 [19] CopyCurSceneToArray[MainPass] Draw:   1  R:  0  W:  0
+      ... 共 97 个 Pass
+============================================================
+
+============================================================
+  📐 顶点格式深度分析
+============================================================
+    总 Draw 数:             1,177
+    分析 Draw 数:           1,177
+
+----------------------------------------
+  【Stream 分布统计】
+----------------------------------------
+    1 Stream(s):     4 次 (  0.3%) - 单 Stream (Interleaved)
+    4 Stream(s):  1173 次 ( 99.7%) - 四 Stream (含 Instancing)
+
+----------------------------------------
+  【Stride 分布统计】
+----------------------------------------
+      8- 15 bytes:    1 (  0.1%) 
+     24- 31 bytes:   12 (  1.0%) 
+     32- 39 bytes:   47 (  4.0%) #
+     40- 47 bytes:  147 ( 12.5%) ######
+     48- 55 bytes:   26 (  2.2%) #
+     64- 71 bytes:  213 ( 18.1%) #########
+     72- 79 bytes:    1 (  0.1%) 
+    104-111 bytes:    1 (  0.1%) 
+    112-119 bytes:  169 ( 14.4%) #######
+    120-127 bytes:  308 ( 26.2%) #############
+    128-135 bytes:   94 (  8.0%) ###
+    136-143 bytes:   63 (  5.4%) ##
+    144-151 bytes:   25 (  2.1%) #
+    152-159 bytes:   70 (  5.9%) ##
+
+----------------------------------------
+  【属性压缩分析】
+----------------------------------------
+    8-bit  压缩属性:   1307 ( 19.5%) - Normal/Color 等
+    16-bit 半精度:     2102 ( 31.4%) - UV/Tangent 等
+    32-bit 全精度:     3289 ( 49.1%) - Position 等
+    ✅ 压缩率 50.9%，顶点数据压缩良好
+
+----------------------------------------
+  【顶点格式 Top 15】
+----------------------------------------
+    1. 使用 375 次, Stride=116 bytes, Streams=4, 顶点总数=1,028,298
+       - BINORMAL:RGBA16_SNORM [16-bit半精度]
+       - NORMAL:RGBA8_UNORM [8-bit压缩]
+       - POSITION:RGBA16_FLOAT [16-bit半精度]
+       - TANGENT:RGBA16_SNORM [16-bit半精度]
+       - TEXCOORD0:RG32_FLOAT
+       - TEXCOORD3:RGBA32_FLOAT
+       ... 还有 2 个属性
+       示例 EID: 2410, 2416, 2422
+    2. 使用 128 次, Stride=152 bytes, Streams=4, 顶点总数=205,752
+       - BINORMAL:RGBA16_SNORM [16-bit半精度]
+       - COLOR:RGBA8_UNORM [8-bit压缩]
+       - NORMAL:RGBA8_UNORM [8-bit压缩]
+       - POSITION:RGBA16_FLOAT [16-bit半精度]
+       - TANGENT:RGBA16_SNORM [16-bit半精度]
+       - TEXCOORD0:RG32_FLOAT
+       ... 还有 2 个属性
+       示例 EID: 1595, 1605, 1615
+    3. 使用 97 次, Stride=128 bytes, Streams=4, 顶点总数=28,607
+       - COLOR:RGBA8_UNORM [8-bit压缩]
+       - POSITION:RGB32_FLOAT
+       - TEXCOORD0:RG32_FLOAT
+       示例 EID: 7612, 7617, 7640
+    4. 使用 73 次, Stride=36 bytes, Streams=4, 顶点总数=31,980
+       - NORMAL:RGBA8_UNORM [8-bit压缩]
+       - POSITION:RGBA16_FLOAT [16-bit半精度]
+       - TEXCOORD0:RG32_FLOAT
+       示例 EID: 481, 487, 7508
+    5. 使用 64 次, Stride=68 bytes, Streams=4, 顶点总数=2,304
+       - POSITION:RGB32_FLOAT
+       - TEXCOORD2:RGBA32_FLOAT
+       - TEXCOORD3:RGBA32_FLOAT
+       示例 EID: 6242, 6264, 6286
+    6. 使用 54 次, Stride=128 bytes, Streams=4, 顶点总数=162
+       - POSITION:RGBA32_FLOAT
+       - TEXCOORD0:RG32_FLOAT
+       示例 EID: 940, 954, 968
+    7. 使用 51 次, Stride=124 bytes, Streams=4, 顶点总数=2,130
+       - POSITION:RGB32_FLOAT
+       示例 EID: 6231, 6253, 6275
+    8. 使用 44 次, Stride=136 bytes, Streams=4, 顶点总数=1,890
+       - COLOR:RGBA8_UNORM [8-bit压缩]
+       - POSITION:RGB32_FLOAT
+       - TEXCOORD0:RG32_FLOAT
+       - TEXCOORD1:RG32_FLOAT
+       示例 EID: 9129, 9135, 9141
+    9. 使用 41 次, Stride=36 bytes, Streams=4, 顶点总数=38,982
+       - BINORMAL:RGBA16_SNORM [16-bit半精度]
+       - NORMAL:RGBA8_UNORM [8-bit压缩]
+       - POSITION:RGBA16_FLOAT [16-bit半精度]
+       - TANGENT:RGBA16_SNORM [16-bit半精度]
+       - TEXCOORD0:RG32_FLOAT
+       示例 EID: 1757, 1764, 1771
+    10. 使用 41 次, Stride=124 bytes, Streams=4, 顶点总数=276,156
+       - BINORMAL:RGBA16_SNORM [16-bit半精度]
+       - BLENDINDICES:RGBA8_UINT [8-bit压缩]
+       - BLENDWEIGHT:RGBA8_UNORM [8-bit压缩]
+       - NORMAL:RGBA8_UNORM [8-bit压缩]
+       - POSITION:RGBA16_FLOAT [16-bit半精度]
+       - TANGENT:RGBA16_SNORM [16-bit半精度]
+       ... 还有 1 个属性
+       示例 EID: 3193, 3199, 3205
+    11. 使用 37 次, Stride=64 bytes, Streams=4, 顶点总数=51,981
+       - COLOR:RGBA8_UNORM [8-bit压缩]
+       - NORMAL:RGBA8_UNORM [8-bit压缩]
+       - POSITION:RGBA16_FLOAT [16-bit半精度]
+       - TEXCOORD0:RG32_FLOAT
+       - TEXCOORD2:RGBA32_FLOAT
+       示例 EID: 308, 318, 325
+    12. 使用 34 次, Stride=40 bytes, Streams=4, 顶点总数=238,260
+       - NORMAL:RGBA8_UNORM [8-bit压缩]
+       - POSITION:RGB32_FLOAT
+       - TEXCOORD0:RG32_FLOAT
+       示例 EID: 2173, 2179, 2185
+    13. 使用 30 次, Stride=132 bytes, Streams=4, 顶点总数=2,880
+       - TEXCOORD0:RG32_FLOAT
+       示例 EID: 527, 534, 541
+    14. 使用 27 次, Stride=140 bytes, Streams=4, 顶点总数=22,320
+       - BINORMAL:RGBA16_SNORM [16-bit半精度]
+       - NORMAL:RGBA8_UNORM [8-bit压缩]
+       - POSITION:RGBA16_FLOAT [16-bit半精度]
+       - TANGENT:RGBA16_SNORM [16-bit半精度]
+       - TEXCOORD0:RG32_FLOAT
+       - TEXCOORD1:RG32_FLOAT
+       ... 还有 4 个属性
+       示例 EID: 4680, 5798, 5807
+    15. 使用 21 次, Stride=44 bytes, Streams=4, 顶点总数=156,888
+       - BLENDINDICES:RGBA8_UINT [8-bit压缩]
+       - BLENDWEIGHT:RGBA8_UNORM [8-bit压缩]
+       - NORMAL:RGBA8_UNORM [8-bit压缩]
+       - POSITION:RGBA16_FLOAT [16-bit半精度]
+       - TEXCOORD0:RG32_FLOAT
+       示例 EID: 427, 433, 442
+
+----------------------------------------
+  【Messiah EVertexFormat 匹配分析】
+----------------------------------------
+    ✓ 大型格式 (116B) - 含 Tangent/Binormal (使用 375 次)
+    ✓ 大型格式 (152B) - 含 Tangent/Binormal (使用 128 次)
+    ✓ 多 Stream 拆分格式 (4 streams, 128B) (使用 97 次)
+    ✓ P3F_C4B_N4B_T2F_T2F (36B) - 有顶点色+Lightmap (使用 73 次)
+    ✓ 多 Stream 拆分格式 (4 streams, 68B) (使用 64 次)
+    ✓ 多 Stream 拆分格式 (4 streams, 128B) (使用 54 次)
+    ✓ 多 Stream 拆分格式 (4 streams, 124B) (使用 51 次)
+    ✓ 多 Stream 拆分格式 (4 streams, 136B) (使用 44 次)
+    ✓ P3F_C4B_N4B_T2F_T2F (36B) - 有顶点色+Lightmap (使用 41 次)
+    ✓ 大型格式 (124B) - 含 Tangent/Binormal (使用 41 次)
+
+----------------------------------------
+  【总结评估】
+----------------------------------------
+    唯一格式数:          31
+    分析 Draw 数:        1177
+    ❌ 格式种类过多，可能导致 PSO 碎片化
+============================================================
+
+============================================================
+  🔍 纹理精度匹配分析
+============================================================
+    分析 Draw 数:           1,177
+    小纹理阈值:          ≤512×512
+
+----------------------------------------
+  【小纹理命中统计】
+----------------------------------------
+    绑定小纹理的 Draw:          0 (0.0%)
+
+----------------------------------------
+  【TEXCOORD 属性精度分布 (全局)】
+----------------------------------------
+    RG32_FLOAT  (32-bit 全精度):  2930 (100.0%)
+
+----------------------------------------
+  【小纹理 (≤512×512) 场景下 TEXCOORD 精度】
+----------------------------------------
+
+----------------------------------------
+  【优化评估】
+----------------------------------------
+    可优化 Draw 数:             0 (0.0%)
+    预估可节省带宽:               0 B
+    (float32 UV → u16 unorm UV, 每分量省 2 bytes)
+    ✅ 无需优化: 小纹理 Draw 均未使用高精度 UV
+============================================================
+
+============================================================
+  ⏱️ 各阶段耗时汇总
+============================================================
+    连接远程服务器                            0.03s
+    上传 RDC 文件                          6.83s
+    创建回放控制器                            6.39s
+    基础统计                               0.02s
+    内存分析                               0.01s
+    Overdraw 估算                        0.01s
+    Shader 绑定浪费                      196.16s
+    顶点属性浪费                           189.20s
+    Pass 依赖分析                        203.04s
+    顶点格式深度分析                         205.71s
+    纹理精度匹配分析                         205.42s
+    总计 (含脚本开销)                      1012.82s
+============================================================
+
+============================================================
+  ⏱️ 各阶段耗时汇总
+============================================================
+    连接远程服务器                            0.03s
+    上传 RDC 文件                          6.83s
+    创建回放控制器                            6.39s
+    基础统计                               0.02s
+    内存分析                               0.01s
+    Overdraw 估算                        0.01s
+    Shader 绑定浪费                      196.16s
+    顶点属性浪费                           189.20s
+    Pass 依赖分析                        203.04s
+    顶点格式深度分析                         205.71s
+    纹理精度匹配分析                         205.42s
+    总计                              1012.81s
+============================================================
