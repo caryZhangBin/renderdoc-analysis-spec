@@ -145,13 +145,14 @@ def main():
             analyzer.format_report(report, results)
 
         # ═══════════════════════════════════════════════
-        # 3. Overdraw 估算 (轻量, 遍历 Action 树)
+        # 3. Overdraw 分析 (重量, PixelHistory 精确采样
+        #    + 三角形估算对比, 需要 SetFrameEvent)
         # ═══════════════════════════════════════════════
         if 'overdraw' not in skip_set:
             analyzer = OverdrawAnalyzer(controller, rd)
             results, elapsed = run_analyzer(
-                "Overdraw 估算", "🎨", analyzer, report,
-                make_progress("Overdraw")
+                "Overdraw 精确分析", "🎨", analyzer, report,
+                make_progress("Overdraw"), heartbeat_interval=10
             )
             analyzer.format_report(report, results)
 

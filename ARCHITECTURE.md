@@ -18,8 +18,9 @@ RenderDoc Analyzer 的核心设计目标：
 ```
 ┌─────────────────────────────────────────────────────────────┐
 │                       应用层 (Application)                   │
-│   analyze_all.py / analyze_rdc.py / analyze_android_remote  │
-│                     命令行入口、参数解析                       │
+│   run_basic_stats.py / run_full_analysis.py                 │
+│   run_overdraw.py / run_resource_diff.py                    │
+│              android/ 入口脚本、命令行解析                     │
 ├─────────────────────────────────────────────────────────────┤
 │                       调度层 (Scheduler)                     │
 │                     AnalysisScheduler                        │
@@ -33,12 +34,52 @@ RenderDoc Analyzer 的核心设计目标：
 │     ├── ShaderBindingAnalyzer     遍历分析                   │
 │     ├── OverdrawAnalyzer          遍历分析                   │
 │     ├── VertexFormatAnalyzer      遍历分析  [v1.1 新增]      │
-│     └── TexturePrecisionAnalyzer  遍历分析  [v1.1 新增]      │
+│     ├── TexturePrecisionAnalyzer  遍历分析  [v1.1 新增]      │
+│     └── PassDependencyAnalyzer    静态分析                   │
+├─────────────────────────────────────────────────────────────┤
+│                       对比层 (Comparators)  [v1.2 新增]      │
+│     ResourceSnapshotCollector     资源快照提取                │
+│     ResourceDiffComparator        多帧资源 Diff 对比         │
+│         (检测泄漏嫌疑、闲置资源、显存增长归因)                 │
 ├─────────────────────────────────────────────────────────────┤
 │                       基础设施层 (Infrastructure)            │
-│           RenderDoc Python API (renderdoc.pyd)              │
-│           IReplayController | CaptureFile | Reflection      │
+│     core/progress.py              心跳进度线程               │
+│     core/report.py                报告构建与保存             │
+│     RenderDoc Python API (renderdoc.pyd)                    │
+│     IReplayController | CaptureFile | Reflection            │
 └─────────────────────────────────────────────────────────────┘
+```
+
+### 代码目录结构
+
+```
+spec/code/
+├── analyzers/                      # 单帧分析器 (平台无关)
+│   ├── __init__.py
+│   ├── basic_stats.py              # 基础统计
+│   ├── memory.py                   # 内存分析
+│   ├── overdraw.py                 # Overdraw 估算
+│   ├── pass_dependency.py          # Pass 依赖分析
+│   ├── shader_bindings.py          # Shader 绑定浪费
+│   ├── texture_precision.py        # 纹理精度匹配
+│   ├── vertex_attrs.py             # 顶点属性浪费
+│   └── vertex_format.py            # 顶点格式深度分析
+├── comparators/                    # 多帧对比器 [v1.2 新增]
+│   ├── __init__.py
+│   └── resource_diff.py            # 资源 Diff (泄漏检测)
+├── core/                           # 基础设施
+│   ├── __init__.py
+│   ├── progress.py                 # ProgressHeartbeat 心跳线程
+│   └── report.py                   # ReportBuilder 报告构建器
+├── android/                        # Android 平台入口脚本
+│   ├── __init__.py
+│   ├── remote_connection.py        # 远程连接管理
+│   ├── run_basic_stats.py          # 基础统计入口
+│   ├── run_full_analysis.py        # 综合分析入口
+│   ├── run_overdraw.py             # Overdraw 分析入口
+│   └── run_resource_diff.py        # 资源 Diff 入口
+└── reports/                        # 自动生成的报告目录
+    └── *.txt
 ```
 
 ---
